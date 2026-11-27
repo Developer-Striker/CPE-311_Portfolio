@@ -27,7 +27,7 @@
   <p>🔬 Simulating FET biasing and DC audio amplifiers using <b>NI Multisim</b>.</p>
   <p>⚙️ Leveling up in C++ data structures and Python data visualization.</p>
   <br>
-  <p><i>⚡ <b>Fun fact:</b> Ibang bata nga walang makain ~ Coach Jeymz</i></p>
+  <p><i>⚡ <b>Fun fact:</b> "Ibang bata nga walang makain eh."~ Coach Jeymz</i></p>
 </div>
 
 <br><br>
